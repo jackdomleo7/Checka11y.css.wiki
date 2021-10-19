@@ -1,4 +1,4 @@
-Checka11y.css v2 comes with an important update to the way we use Sass.
+Checka11y.css v2 comes with an important update to the way we use Sass. If you are only using the `.css` of Checka11y.css and you are **not** using the Sass of Checka11y.css, then v2 will have no impact and no breaking changes to you.
 
 ## Dropped support for node-sass
 Firstly, Sass have deprecated the [node-sass](https://www.npmjs.com/package/node-sass) package. So we have migrated to use [sass](https://www.npmjs.com/package/sass) and have dropped all support for node-sass.
