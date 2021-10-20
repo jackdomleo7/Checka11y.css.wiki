@@ -20,7 +20,7 @@ Secondly, we refactored the project to replace the `@import` at-rule with the `@
 
 So what does this mean for you?
 
-Well, this will only cause a breaking change for you if you are overriding any of the Checka11y.css Sass `!default` variables, as described in the above point. If you are not overriding any of these using Sass, you can carry on using `@import "~checka11y-css/src/checka11y";`.
+Well, this will only cause a breaking change for you if you are overriding any of the Checka11y.css Sass `!default` variables, as described in the above point. If you are not overriding any of these using Sass, you can carry on using `@import "~checka11y-css/src/checka11y";` exactly as you were before.
 
 However, if you are overriding the `!default` Sass variables, then it is likely you are currently doing something like this:
 
@@ -39,3 +39,8 @@ The above code will work with checka11y-css@1.x because you are defining the var
   $font-size: 24px
 );
 ```
+
+## Useful resources
+- https://sass-lang.com/blog/libsass-is-deprecated
+- https://sass-lang.com/documentation/at-rules/import
+- https://sass-lang.com/documentation/at-rules/use
