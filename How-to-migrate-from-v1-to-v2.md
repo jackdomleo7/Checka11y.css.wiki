@@ -3,7 +3,7 @@ Checka11y.css v2 comes with an important update to the way we use Sass. If you a
 ## Dropped support for node-sass
 Firstly, Sass have deprecated the [node-sass](https://www.npmjs.com/package/node-sass) package. So we have migrated to use [sass](https://www.npmjs.com/package/sass) and have dropped all support for node-sass.
 
-## Renamed the the Sass `!default` variables
+## Renamed the Sass `!default` variables
 We took this opportunity to rename some of our `!default` Sass variables to make them less generic.
 - `$text-warning` -> `$checka11y-text-warning`
 - `$bg-warning` -> `$checka11y-bg-warning`
